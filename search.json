@@ -123,7 +123,7 @@
     "href": "talks.html",
     "title": "Talks and posters",
     "section": "",
-    "text": "October 2026 Energy scaling for von Kármán elastic plates with positional constraints Talk, Shape optimization, PDE and Nonlinear Analysis, Toulon.\n\nSlides (PDF)\n\n\n\nJune–July 2026 Energy scaling for von Kármán elastic plates with positional constraints Poster, Asymptotic Behaviors of systems of PDEs arising in physics and biology (ABPDE, 6th edition), Lille.\n\nPoster (PDF)\n\n\n\n21 May 2025 Partial scaling results for von Kármán elastic plates with positional constraints Talk, NTM – Journées d’analyse appliquée Nice–Toulon–Marseille (19–21 May 2025)."
+    "text": "October 2026 Energy scaling for von Kármán elastic plates with positional constraints Slides Talk, Shape optimization, PDE and Nonlinear Analysis, Toulon.\n\n\nJune–July 2026 Energy scaling for von Kármán elastic plates with positional constraints Poster Poster, Asymptotic Behaviors of systems of PDEs arising in physics and biology (ABPDE, 6th edition), Lille.\n\n\n21 May 2025 Partial scaling results for von Kármán elastic plates with positional constraints Talk, NTM – Journées d’analyse appliquée Nice–Toulon–Marseille (19–21 May 2025)."
   },
   {
     "objectID": "publications.html",
@@ -137,7 +137,7 @@
     "href": "publications.html#preprints",
     "title": "Publications",
     "section": "Preprints",
-    "text": "Preprints\n\nEnergy scaling for von Kármán elastic plates with positional constraints G. Vizzari. Preprint, 2026. arXiv:2611.27844 [math.AP], HAL: hal-05841276. Submitted to Calculus of Variations and Partial Differential Equations.\n\nPDF arXiv HAL"
+    "text": "Preprints\n\nEnergy scaling for von Kármán elastic plates with positional constraints PDF arXiv HAL G. Vizzari. Preprint, 2026. arXiv:2611.27844 [math.AP], HAL: hal-05841276. Submitted to Calculus of Variations and Partial Differential Equations."
   },
   {
     "objectID": "publications.html#in-preparation",
@@ -151,6 +151,6 @@
     "href": "publications.html#theses",
     "title": "Publications",
     "section": "Theses",
-    "text": "Theses\n\nVariational study of incompatible elastic plates PhD thesis, Université de Toulon. Supervisor: M. R. Pakzad. In progress, defence expected in 2027.\n\n\nStudy of general Monge–Ampère constraint conditions in variational models for prestrained plates Master’s thesis, University of Padua and Université Paris-Dauphine – PSL (MAPPA double degree), 2023. Supervisors: M. R. Pakzad, M. Cirant.\n\nPDF\n\n\n\nFourier transform restriction and fractal sets of \\(\\mathbb{R}\\) Diploma thesis, Scuola Galileiana di Studi Superiori, Padua, 2024. Supervisor: P. Ciatti.\n\nPDF\n\n\n\nUniforme rettificabilità e operatore integrale di Cauchy Bachelor’s thesis, University of Padua, 2021. Supervisor: R. Monti.\n\nPDF"
+    "text": "Theses\n\nVariational study of incompatible elastic plates PhD thesis, Université de Toulon. Supervisor: M. R. Pakzad. In progress, defence expected in 2027.\n\n\nStudy of general Monge–Ampère constraint conditions in variational models for prestrained plates PDF Master’s thesis, University of Padua and Université Paris-Dauphine – PSL (MAPPA double degree), 2023. Supervisors: M. R. Pakzad, M. Cirant.\n\n\nFourier transform restriction and fractal sets of \\(\\mathbb{R}\\) PDF Diploma thesis, Scuola Galileiana di Studi Superiori, Padua, 2024. Supervisor: P. Ciatti.\n\n\nUniforme rettificabilità e operatore integrale di Cauchy PDF Bachelor’s thesis, University of Padua, 2021. Supervisor: R. Monti."
   }
 ]
